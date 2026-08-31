@@ -1,13 +1,10 @@
 "use strict";
 
 import { React } from "reaction";
-import { arrayUtilities } from "necessary";
 
 import dispatcher from "../dispatcher";
 
 import { SET_VISIBILITY_FILTER } from "../constants";
-
-const { first } = arrayUtilities;
 
 const FilterLink = (props, context) => {
   const { children, filter } = props,
@@ -44,3 +41,5 @@ const FilterLink = (props, context) => {
 };
 
 export default FilterLink;
+
+function first(array) { return array[0];}
