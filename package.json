@@ -1,7 +1,7 @@
 {
   "name": "inference",
   "author": "James Smith",
-  "version": "2.0.154",
+  "version": "2.0.155",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/inference",
   "description": "A dispatcher in a similar vein to Redux.",
@@ -12,11 +12,11 @@
   "dependencies": {},
   "devDependencies": {
     "@swc/core": "1.13.20",
-    "esbuild": "0.11.14",
+    "esbuild": "^0.27.2",
     "reaction": "^4.0.80",
     "lively-cli": "^3.0.3",
     "subservience": "^1.2.24",
-    "watchful-cli": "^1.7.102"
+    "watchful-cli": "^1.7.109"
   },
   "scripts": {
     "start": "node ./bin/main.js",
